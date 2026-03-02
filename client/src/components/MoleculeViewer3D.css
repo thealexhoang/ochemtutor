@@ -1,0 +1,73 @@
+.molecule-viewer-3d {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(15, 23, 42, 0.95);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.molecule-viewer-3d-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 0.5rem;
+}
+
+.molecule-viewer-3d-title {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #e2e8f0;
+}
+
+.molecule-viewer-3d-close {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  background: #334155;
+  border: 1px solid #475569;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.molecule-viewer-3d-close:hover {
+  background: #475569;
+}
+
+.molecule-viewer-3d-body {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #334155;
+}
+
+.molecule-viewer-3d-loading,
+.molecule-viewer-3d-error {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  color: #94a3b8;
+  font-size: 1rem;
+}
+
+.molecule-viewer-3d-error {
+  color: #fca5a5;
+}
+
+.molecule-viewer-3d-canvas {
+  width: 100%;
+  min-width: 300px;
+  height: 400px;
+  min-height: 400px;
+  background: #0f172a;
+}

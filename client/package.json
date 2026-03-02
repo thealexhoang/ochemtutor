@@ -1,0 +1,30 @@
+{
+  "name": "ochemtutor-client",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "diagnostics:browser": "node scripts/run-diagnostics-browser.mjs"
+  },
+  "dependencies": {
+    "@loschmidt/jsme-react": "^1.0.2",
+    "@rdkit/rdkit": "^2025.3.4-1.0.0",
+    "3dmol": "^2.5.4",
+    "kekule": "^1.0.3",
+    "kekule-react": "^0.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0",
+    "smiles-drawer": "^2.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "playwright": "^1.49.0",
+    "vite": "^5.4.1"
+  }
+}

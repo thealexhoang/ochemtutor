@@ -1,0 +1,75 @@
+.molecule-drawer {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.molecule-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.molecule-drawer-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.molecule-drawer-close {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.875rem;
+  color: #94a3b8;
+  background: transparent;
+  border: 1px solid #334155;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.molecule-drawer-close:hover {
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+.molecule-drawer-hint {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.molecule-drawer-error {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.875rem;
+  color: #fca5a5;
+}
+
+.molecule-drawer-editor {
+  margin-bottom: 1rem;
+  min-height: 320px;
+  border: 1px solid #334155;
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+.molecule-drawer-editor > div {
+  width: 100% !important;
+}
+
+.molecule-drawer-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.molecule-drawer-use {
+  flex: 0 0 auto;
+}
+
+/* JSME applet often uses white background; keep border visible */
+.molecule-drawer-editor iframe,
+.molecule-drawer-editor applet {
+  max-width: 100%;
+}

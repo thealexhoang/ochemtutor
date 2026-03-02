@@ -1,0 +1,90 @@
+.message-content-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.5rem 0.25rem;
+}
+
+.message-content-inner--plain {
+  display: block;
+}
+
+.message-content-plain {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+.message-content-inner .message-content-smiles {
+  flex-shrink: 0;
+}
+
+/* Only grow markdown when it's the sole block (e.g. assistant); user segments stay inline. */
+.message-content-markdown {
+  flex: 0 1 auto;
+  min-width: 0;
+  display: inline;
+}
+
+.message-content-inner > .message-content-markdown:only-child {
+  flex: 1;
+}
+
+.message-content-markdown > * {
+  display: inline;
+}
+
+.message-content-p {
+  display: block;
+  margin: 0 0 0.5em 0;
+}
+
+.message-content-p:last-child {
+  margin-bottom: 0;
+}
+
+.message-content-strong {
+  font-weight: 700;
+}
+
+.message-content-list {
+  display: block;
+  margin: 0.25em 0 0.5em 1.25em;
+  padding-left: 1em;
+}
+
+.message-content-list--ordered {
+  list-style-type: decimal;
+}
+
+.message-content-list-item {
+  margin: 0.15em 0;
+}
+
+.message-content-pre {
+  display: block;
+  margin: 0.5em 0;
+  padding: 0.75em;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 0.375rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-size: 0.9em;
+}
+
+.message-content-inline-code {
+  padding: 0.1em 0.3em;
+  background: #1e293b;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+
+/* KaTeX block and inline math in Markdown + LaTeX mode */
+.message-content-markdown--latex .katex-display {
+  margin: 0.5em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

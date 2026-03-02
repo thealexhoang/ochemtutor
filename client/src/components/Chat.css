@@ -1,0 +1,375 @@
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.provider-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.provider-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+.provider-select {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  background: #1e293b;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.provider-select:focus {
+  outline: none;
+  border-color: #0ea5e9;
+}
+
+.provider-select:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.openrouter-models {
+  margin-bottom: 1rem;
+}
+
+.openrouter-models .provider-row {
+  margin-bottom: 0.5rem;
+}
+
+.openrouter-models .provider-row:last-child {
+  margin-bottom: 0;
+}
+
+.banner {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.banner--warn {
+  background: #422006;
+  color: #fcd34d;
+  border: 1px solid #b45309;
+}
+
+.banner code {
+  padding: 0.15rem 0.4rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem 0;
+  margin-bottom: 1rem;
+}
+
+.placeholder {
+  color: #64748b;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin: 0;
+}
+
+.message {
+  margin-bottom: 1rem;
+}
+
+.message-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-bottom: 0.25rem;
+}
+
+.message--user .message-label {
+  color: #67e8f9;
+}
+
+.message-format-options {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.message-format-toggle {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.7rem;
+  color: #94a3b8;
+  background: transparent;
+  border: 1px solid #475569;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.message-format-toggle:hover {
+  color: #e2e8f0;
+  border-color: #64748b;
+}
+
+.message-format-toggle--active {
+  color: #0ea5e9;
+  border-color: #0ea5e9;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+.message-content {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.message--user .message-content {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.message--assistant .message-content {
+  background: #1e3a2f;
+  color: #bbf7d0;
+  border: 1px solid #166534;
+}
+
+.message-content--loading {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.error {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: #3f1d1d;
+  color: #fca5a5;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.form-input-row .input {
+  flex: 1;
+}
+
+.input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.input::placeholder {
+  color: #64748b;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2);
+}
+
+.input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.button {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+  background: #22d3ee;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.button:hover:not(:disabled) {
+  background: #67e8f9;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.button--secondary {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+.button--secondary:hover:not(:disabled) {
+  background: #475569;
+}
+
+.drawn-smiles-chip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+}
+
+.drawn-smiles-label {
+  color: #94a3b8;
+}
+
+.drawn-smiles-value {
+  padding: 0.2rem 0.4rem;
+  background: #1e293b;
+  border-radius: 0.25rem;
+  color: #67e8f9;
+  font-size: 0.8em;
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drawn-smiles-view3d {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  color: #67e8f9;
+  background: transparent;
+  border: 1px solid #334155;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.drawn-smiles-view3d:hover {
+  background: #1e293b;
+  border-color: #0ea5e9;
+}
+
+.drawn-smiles-download {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  color: #67e8f9;
+  background: transparent;
+  border: 1px solid #334155;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.drawn-smiles-download:hover:not(:disabled) {
+  background: #1e293b;
+  border-color: #0ea5e9;
+}
+
+.drawn-smiles-download:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.drawn-smiles-clear {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  color: #fca5a5;
+  background: transparent;
+  border: 1px solid #7f1d1d;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.drawn-smiles-clear:hover {
+  background: #3f1d1d;
+}
+
+.image-label {
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.image-label-text {
+  text-decoration: underline;
+}
+
+.image-label:hover .image-label-text {
+  color: #e2e8f0;
+}
+
+.image-input {
+  position: absolute;
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.image-preview-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.image-preview {
+  max-width: 120px;
+  max-height: 80px;
+  border-radius: 0.375rem;
+  border: 1px solid #334155;
+  object-fit: contain;
+}
+
+.image-remove {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.8rem;
+  color: #fca5a5;
+  background: transparent;
+  border: 1px solid #7f1d1d;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.image-remove:hover {
+  background: #3f1d1d;
+}
+
+.message-image-tag,
+.message-molecule-tag {
+  font-size: 0.85em;
+  color: #94a3b8;
+  font-style: italic;
+}
